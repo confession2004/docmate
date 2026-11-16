@@ -1,3 +1,4 @@
+from analyze_text import analyze_text
 
 def read_text_file(file_path):
     try:
@@ -11,15 +12,6 @@ def read_text_file(file_path):
         print(f"错误：文件 {file_path} 的编码不正确")
 
     return None
-
-
-def analyze_text(content):
-    char_count = len(content)
-    line_count = len(content.splitlines())
-    unit_count = len(content.split())
-
-    return char_count, line_count, unit_count
-
 
 def main():
     print("Welcome to DocMate!")
@@ -50,3 +42,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+    
